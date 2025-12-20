@@ -30,7 +30,7 @@ This repository includes:
 - Strategy-based configuration for easy addition of new providers (Apple, GitHub, etc.).
 - Versioned API routing (`/v1/`).
 
----
+```text
 
 ## 📦 **Project Structure**
 
@@ -53,7 +53,7 @@ This repository includes:
 ├── .env
 └── package.json
 
-
+```
 ⚙️ Setup Instructions
 1. Clone the repo
 Bash
