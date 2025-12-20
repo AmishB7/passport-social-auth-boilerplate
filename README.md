@@ -150,6 +150,7 @@ JSON
 }
 ```
 🛠 Technologies Used
+```text
 Node.js & Express - Backend Framework
 
 Passport.js - Authentication Middleware
@@ -161,11 +162,13 @@ MySQL - Relational Database
 JWT (jsonwebtoken) - Secure token-based authentication
 
 Dotenv - Environment management
+```
 
 📝 Example Controller
 The boilerplate uses a clean controller pattern to handle successful logins:
 
 JavaScript
+```text
 
 const jwt = require('jsonwebtoken');
 
@@ -179,6 +182,7 @@ module.exports = async (req, res) => {
   const accessToken = jwt.sign(req.user, process.env.SECRET, { expiresIn: '2d' });
   return res.redirect(`${redirectUrl}?status=success&token=${accessToken}`);
 };
+```
 
 📄 License
 MIT License © 2025
