@@ -167,7 +167,6 @@ Dotenv - Environment management
 📝 Example Controller
 The boilerplate uses a clean controller pattern to handle successful logins:
 
-JavaScript
 ```text
 
 const jwt = require('jsonwebtoken');
