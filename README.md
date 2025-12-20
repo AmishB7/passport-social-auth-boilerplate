@@ -55,17 +55,20 @@ This repository includes:
 
 ```
 ⚙️ Setup Instructions
+
 1. Clone the repo
 Bash
-
+```text
 git clone https://github.com/AmishB7/passport-social-auth-boilerplate.git
 cd passport-social-auth-boilerplate
+```
 2. Install dependencies
 Bash
-
+```text
 npm install
+```
 3. Create a .env file
-Code snippet
+```text
 
 # Database Config
 DB_USER=your_db_user
@@ -89,16 +92,20 @@ FACEBOOK_APP_SECRET=your_fb_secret
 # LINE OAuth
 LINE_CHANNEL_ID=your_line_id
 LINE_CHANNEL_SECRET=your_line_secret
+```
 4. Run Sequelize commands
 Bash
-
+```text
 npx sequelize-cli db:create
 npx sequelize-cli db:migrate
+```
 5. Start the server
 Bash
-
+```text
 npm start
+```
 🔄 OAuth Authentication Flow
+```text
 Step 1: User Initiates Login
 The frontend directs the user to the backend endpoint:
 
@@ -141,6 +148,7 @@ JSON
     "googleName": "John Doe"
   }
 }
+```
 🛠 Technologies Used
 Node.js & Express - Backend Framework
 
