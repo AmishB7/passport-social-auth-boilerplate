@@ -1,40 +1,38 @@
-passport-social-auth-boilerplate
+# **passport-social-auth-boilerplate**
+
 A production-ready Node.js authentication boilerplate with Google, Facebook & Line OAuth login, JWT token generation, Sequelize ORM, MySQL, Passport.js, and clean controller–service architecture. Perfect starter kit for modern web and mobile apps.
+
+[![Node.js](https://img.shields.io/badge/Node.js-18.x-green?logo=node.js)](https://nodejs.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 This repository includes:
 
-✅ Multi-provider OAuth (Google, Facebook, LINE)
+- ✅ **Multi-provider OAuth** (Google, Facebook, LINE)
+- ✅ **Passport.js** strategies integration
+- ✅ **JWT-based** session handling
+- ✅ **Sequelize** models & migrations for User management
+- ✅ **Unified Callback** handling & Frontend redirection
+- ✅ **Secure Environment** Variable configuration
+- ✅ **Clean Express** controller-based architecture
 
-✅ Passport.js strategies integration
+---
 
-✅ JWT-based session handling
+## 🚀 **Features**
 
-✅ Sequelize models & migrations for User management
+### 🔑 **Multi-Platform Login**
+- Standardized authentication flow for Google, Facebook, and LINE.
+- Automatic User creation/finding in MySQL using Sequelize.
 
-✅ Unified Callback handling & Frontend redirection
+### 🛡️ **Secure Token Management**
+- Stateless authentication using JSON Web Tokens (JWT).
+- Securely passes tokens to the frontend via URL parameters upon successful login.
 
-✅ Secure Environment Variable configuration
+### 🏗️ **Scalable Architecture**
+- Strategy-based configuration for easy addition of new providers (Apple, GitHub, etc.).
+- Versioned API routing (`/v1/`).
 
-✅ Clean Express controller-based architecture
+---
 
-🚀 Features
-🔑 Multi-Platform Login
-Standardized authentication flow for Google, Facebook, and LINE.
-
-Automatic User creation/finding in MySQL using Sequelize.
-
-🛡️ Secure Token Management
-Stateless authentication using JSON Web Tokens (JWT).
-
-Securely passes tokens to the frontend via URL parameters upon successful login.
-
-🏗️ Scalable Architecture
-Strategy-based configuration for easy addition of new providers (Apple, GitHub, etc.).
-
-Versioned API routing (/v1/).
-
-📦 Project Structure
-Plaintext
+## 📦 **Project Structure**
 
 /passport-social-auth-boilerplate
 │
@@ -54,6 +52,8 @@ Plaintext
 ├── .gitignore
 ├── .env
 └── package.json
+
+
 ⚙️ Setup Instructions
 1. Clone the repo
 Bash
