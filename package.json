@@ -1,0 +1,36 @@
+{
+  "name": "passport-social-auth-boilerplate",
+  "version": "1.0.0",
+  "description": "Various Social OAuth login passport boilerplate",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon server/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmishB7/passport-social-auth-boilerplate.git"
+  },
+  "author": "Amish",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AmishB7/passport-social-auth-boilerplate/issues"
+  },
+  "homepage": "https://github.com/AmishB7/passport-social-auth-boilerplate#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "errorhandler": "^1.5.2",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "http-status": "^2.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.16.0",
+    "passport": "^0.7.0",
+    "passport-facebook": "^3.0.0",
+    "passport-google-oauth20": "^2.0.0",
+    "passport-line": "^0.0.4",
+    "sequelize": "^6.37.7",
+    "sequelize-cli": "^6.6.3"
+  }
+}
